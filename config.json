@@ -1,0 +1,45 @@
+{
+  "ads": {
+    "enabled": false,
+    "app_open": { "enabled": true, "min_background_seconds": 5, "cooldown_seconds": 10 },
+    "interstitial": { "enabled": true, "after_actions": 5, "min_interval_seconds": 60 },
+    "native": { "enabled": true },
+    "rewarded": { "enabled": true },
+    "banner": { "enabled": true },
+    "admob_ids": {
+      "app_id": "ca-app-pub-8099043033806787~6959791291",
+      "app_open": "ca-app-pub-3940256099942544/9257395921",
+      "interstitial": "ca-app-pub-3940256099942544/1033173712",
+      "native": "ca-app-pub-3940256099942544/2247696110",
+      "rewarded": "ca-app-pub-3940256099942544/5224354917",
+      "banner": "ca-app-pub-3940256099942544/6300978111"
+    }
+  },
+  "rate_us": { "min_actions": 3, "min_days_since_install": 2, "cooldown_days": 30, "max_per_year": 3 },
+  "links": {
+    "terms": "https://amineappss.blogspot.com/p/terms-of-service.html",
+    "privacy": "https://amineappss.blogspot.com/p/spyscan-hidden-camera-finder-privacy.html",
+    "support": "https://amineappss.blogspot.com/p/contact-us.html",
+    "more_apps": "https://play.google.com/store/apps/developer?id=7577165439232992817",
+    "share_url": "https://play.google.com/store/apps/details?id=com.devicesdetector.roomcheck"
+  },
+  "features": {
+  "rewarded_unlocks": {
+    "wifi_scan": true,
+    "deep_scan": true,
+    "pdf_report": true,
+    "extra_history": true,
+    "deep_scan_report": true,
+    "extra_theme": true,
+    "full_data_export": true,
+    "unlock_hours": {
+      "extra_history": 1,
+      "deep_scan_report": 1,
+      "extra_theme": 1
+    },
+    "unlock_minutes": {
+      "scan_tools":  5
+    }
+  }
+}
+}
