@@ -57,7 +57,7 @@
         "extra_theme": 24
       },
       "unlock_minutes": {
-        "scan_tools": 60
+        "scan_tools": 10
       }
     }
   }
